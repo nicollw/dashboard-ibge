@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard IBGE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard de dados do IBGE</h1>
+    <p id="status">Carregando dados...</p>
+  </header>
+
+  <main>
+    <section class="cartao">
+      <h2>População estimada</h2>
+      <canvas id="grafico-populacao"></canvas>
+    </section>
+
+    <section class="cartao">
+      <h2>PIB a preços correntes</h2>
+      <canvas id="grafico-pib"></canvas>
+    </section>
+
+    <section class="cartao largo">
+      <h2>10 municípios mais populosos de Goiás</h2>
+      <canvas id="grafico-ranking"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fonte: IBGE (API de Dados Agregados e de Localidades)</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+  <script src="script.js"></script>
+</body>
+</html>
